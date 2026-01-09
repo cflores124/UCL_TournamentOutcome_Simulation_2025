@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Excel temp files
+~$*.xlsx
+
+# Large raw scrapes (if any in future)
+data/*raw_dump*.csv
+
+
